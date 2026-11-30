@@ -1,0 +1,30 @@
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+    header .mainHeader {
+        padding: 12px 0;
+    }
+
+    header .mainHeader .logo img {
+        max-height: 30px;
+    }
+
+    header .mainHeader .quickLinks {
+        gap: 14px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    header .topHeader {
+        font-size: 11px;
+        padding: 8px 0;
+    }
+
+    .search-slider-panel {
+        padding: 12px 0 22px;
+    }
+
+    .search-input-group .search-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+}

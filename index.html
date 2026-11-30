@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecobazar</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Header starts here -->
+    <header>
+        <!-- Top Bar -->
+        <div class="topHeader">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-7 text-center text-md-start">
+                        <address class="d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-location-dot location-icon"></i>
+                            <span>Store Location: Keranigonj, Dhaka, Bangladesh</span>
+                        </address>
+                    </div>
+                    <div class="col-lg-6 col-md-5 d-flex align-items-center justify-content-center justify-content-md-end gap-3 mt-2 mt-md-0">
+                        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                            <span class="toggle-track">
+                                <span class="toggle-icon sun"><i class="fa-solid fa-sun"></i></span>
+                                <span class="toggle-thumb"></span>
+                            </span>
+                        </button>
+                        <div class="auth-links d-flex align-items-center gap-2">
+                            <a href="#">Log In</a>
+                            <span class="divider">/</span>
+                            <a href="#">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Middle Header -->
+        <div class="mainHeader">
+            <div class="container">
+                <div class="row align-items-center gy-3">
+                    <!-- Logo -->
+                    <div class="col-6 col-lg-3">
+                        <a href="#" class="logo d-inline-flex align-items-center">
+                            <img src="./images/logo.png" alt="Ecobazar Logo" class="img-fluid">
+                        </a>
+                    </div>
+
+                    <!-- Desktop Search Bar -->
+                    <div class="col-lg-6 d-none d-lg-block">
+                        <form class="header-search-form" id="headerSearchForm">
+                            <div class="search-input-group d-flex align-items-center">
+                                <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                                <input type="text" class="form-control" id="headerSearchInput" placeholder="Search products..." autocomplete="off">
+                                <button type="button" class="btn search-btn open-search-slider">Search</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Quick Links (Wishlist, Cart, Mobile Search & Menu) -->
+                    <div class="col-6 col-lg-3">
+                        <div class="quickLinks d-flex align-items-center justify-content-end gap-3">
+                            <!-- Mobile Search Trigger -->
+                            <button type="button" class="icon-btn d-lg-none open-search-slider" aria-label="Open search">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+
+                            <a href="#" class="icon-btn wishlist-btn" aria-label="Wishlist">
+                                <i class="fa-regular fa-heart"></i>
+                            </a>
+
+                            <span class="vertical-divider d-none d-sm-inline-block"></span>
+
+                            <a href="#" class="cart-link d-flex align-items-center gap-2">
+                                <span class="cart-icon-wrap">
+                                    <i class="fa-solid fa-bag-shopping"></i>
+                                </span>
+                                <span class="cart-info d-none d-sm-flex flex-column">
+                                    <span class="cart-label">Shopping cart:</span>
+                                    <span class="cart-total">&#2547;0.00</span>
+                                </span>
+                            </a>
+
+                            <!-- Mobile Menu Toggle -->
+                            <button class="navbar-toggler d-lg-none icon-btn" type="button" data-bs-toggle="offcanvas"
+                                data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                                aria-label="Toggle navigation">
+                                <i class="fa-solid fa-bars"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation Bar -->
+        <nav class="bottomNav d-none d-lg-block">
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between">
+                    <ul class="nav-menu d-flex align-items-center">
+                        <li><a href="#">Home</a></li>
+                        <li class="nav-dropdown">
+                            <a href="#" class="active">Shop <i class="fa-solid fa-angle-down ms-1"></i></a>
+                            <ul class="dropdown-menu-custom">
+                                <li><a href="#">All Categories</a></li>
+                                <li><a href="#">Fresh Fruits</a></li>
+                                <li><a href="#">Vegetables</a></li>
+                                <li><a href="#">Cooking &amp; Oils</a></li>
+                                <li><a href="#">Beverages</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-dropdown">
+                            <a href="#">Pages <i class="fa-solid fa-angle-down ms-1"></i></a>
+                            <ul class="dropdown-menu-custom">
+                                <li><a href="#">FAQ</a></li>
+                                <li><a href="#">Wishlist</a></li>
+                                <li><a href="#">Shopping Cart</a></li>
+                                <li><a href="#">Checkout</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+
+                    <a href="tel:2195550114" class="nav-phone d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(219) 555-0114</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Header ends here -->
+
+    <!-- Mobile Offcanvas Menu -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileNavOffcanvas" aria-labelledby="mobileNavOffcanvasLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="mobileNavOffcanvasLabel">
+                <img src="./images/logo.png" alt="Ecobazar Logo" height="28">
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="mobile-nav-list d-flex flex-column gap-3">
+                <li><a href="#">Home</a></li>
+                <li><a href="#" class="active">Shop</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Track Order</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <hr class="my-4">
+            <a href="tel:2195550114" class="d-flex align-items-center gap-2 text-dark fw-medium">
+                <i class="fa-solid fa-phone text-success"></i>
+                <span>(219) 555-0114</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Bottom Search Slider / Popup -->
+    <div class="search-slider-overlay" id="searchSliderOverlay" aria-hidden="true">
+        <div class="search-slider-panel" id="searchSliderPanel" role="dialog" aria-modal="true" aria-labelledby="searchSliderTitle">
+            <div class="container">
+                <div class="slider-handle-bar"></div>
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                    <h5 class="mb-0 fw-semibold" id="searchSliderTitle">Search Products</h5>
+                    <button type="button" class="btn-close-slider" id="closeSearchSlider" aria-label="Close search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <form class="slider-search-form mb-4" id="sliderSearchForm">
+                    <div class="search-input-group d-flex align-items-center">
+                        <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                        <input type="text" class="form-control" id="sliderSearchInput" placeholder="Type product name (e.g. Coconut Oil, Mustard Oil)..." autocomplete="off">
+                        <button type="submit" class="btn search-btn">Search</button>
+                    </div>
+                </form>
+
+                <div class="popular-searches mb-3">
+                    <span class="label">Popular:</span>
+                    <div class="tags d-inline-flex flex-wrap gap-2">
+                        <button type="button" class="tag-btn">Coconut Oil</button>
+                        <button type="button" class="tag-btn">Sunflower Oil</button>
+                        <button type="button" class="tag-btn">Mustard Oil</button>
+                        <button type="button" class="tag-btn">Fresh Vegetables</button>
+                        <button type="button" class="tag-btn">Organic Honey</button>
+                    </div>
+                </div>
+
+                <div class="search-results-preview" id="searchResultsPreview">
+                    <!-- Populated dynamically via jQuery -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/jquery-4.1.0.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
